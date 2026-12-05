@@ -10,8 +10,8 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M441F/M441F.rto144.json",
-  "Engineering/RTO-144/M441M/M441M.rto144.json"
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M441F-Input-Module/PINOUTS/M441F.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M441M-Channel-Amplifier/PINOUTS/M441M.rto144.json"
  ],
  "pins": [
   {
@@ -232,6 +232,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M441M/M441M.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M441M-Channel-Amplifier/PINOUTS/M441M.rto144.json"
  }
 }
